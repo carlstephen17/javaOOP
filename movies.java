@@ -3,7 +3,6 @@ public class movies implements Price {
     private double moviePrice;
     private int availableSeats;
 
-    // Correct constructor
     public movies(String movieName, double moviePrice, int availableSeats) {
         this.movieName = movieName;
         this.moviePrice = moviePrice;
@@ -39,7 +38,6 @@ public class movies implements Price {
     }
 }
 
-// Container class for multiple movies
 class Movies {
     private movies[] movieList;
 
