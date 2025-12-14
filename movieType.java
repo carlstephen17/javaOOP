@@ -19,7 +19,6 @@ public class movieType implements Price {
         return additionalCost;
     }
 
-    // Add this to print details
     public void movieTypeDetails() {
         System.out.println("Type: " + movieType + " - Additional Cost: " + additionalCost);
     }
